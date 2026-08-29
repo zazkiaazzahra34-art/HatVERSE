@@ -1,0 +1,248 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5eee5;
+    color: #3d1f0d;
+}
+
+/* HEADER */
+header {
+    background: #4b260f;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    margin-left: 5px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a,
+.icons a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover,
+.icons a:hover {
+    color: #d9a66a;
+}
+
+.icons {
+    display: flex;
+    gap: 20px;
+    font-size: 22px;
+}
+
+/* HERO */
+.hero {
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 8%;
+    background: #ead8c2;
+}
+
+.hero-text {
+    width: 45%;
+}
+
+.hero-text h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #4b260f;
+    color: white;
+    padding: 14px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #70401f;
+}
+
+.hero-img {
+    width: 45%;
+}
+
+.hero-img img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* PRODUK */
+.produk {
+    padding: 50px 7%;
+    text-align: center;
+}
+
+.produk h2,
+.tentang h2,
+.cari h2,
+.keranjang h2,
+.kontak h2 {
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+.produk-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #cdbba8;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin: 15px 0 8px;
+}
+
+.card p {
+    color: #9a5b25;
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.beli {
+    display: block;
+    background: #4b260f;
+    color: white;
+    padding: 12px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.beli:hover {
+    background: #70401f;
+}
+
+/* SECTION */
+.tentang,
+.cari,
+.keranjang,
+.kontak {
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.tentang p {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+.cari input {
+    padding: 13px;
+    width: 250px;
+    border: 1px solid #9a5b25;
+    border-radius: 5px;
+}
+
+.cari button {
+    padding: 13px 20px;
+    border: none;
+    background: #4b260f;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.kontak {
+    background: #ead8c2;
+}
+
+/* FOOTER */
+footer {
+    background: #4b260f;
+    color: white;
+    padding: 25px 7%;
+    text-align: center;
+}
+
+.social {
+    margin-top: 15px;
+}
+
+.social a {
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    margin: 0 10px;
+}
+
+.social a:hover {
+    color: #d9a66a;
+}
+
+/* HP */
+@media (max-width: 800px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .hero-text,
+    .hero-img {
+        width: 100%;
+    }
+
+    .produk-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
